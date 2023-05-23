@@ -49,7 +49,7 @@
 <dd><p>Main page definition</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
-<dd class="field-odd"><p>dict: health status</p>
+<dd class="field-odd"><p>dict: Welcome message</p>
 </dd>
 </dl>
 </dd></dl>
